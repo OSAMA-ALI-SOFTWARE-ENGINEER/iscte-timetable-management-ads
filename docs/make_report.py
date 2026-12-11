@@ -67,7 +67,7 @@ pdf.multi_cell(0, 7, "ADS - Arquitetura e Desenho de Software (2026/2027)\n"
                       "Student: Osama Ali - Master's in Computer Engineering, Iscte\n"
                       "Submission: individual (see Section 8)\n\n"
                       f"Demonstration video: {VIDEO_URL}\n"
-                      "Source code: GitHub repository (link in README of the submission package)")
+                      "Source code: https://github.com/OSAMA-ALI-SOFTWARE-ENGINEER/iscte-timetable-management-ads")
 pdf.ln(6)
 
 pdf.h1("1. Introduction")
