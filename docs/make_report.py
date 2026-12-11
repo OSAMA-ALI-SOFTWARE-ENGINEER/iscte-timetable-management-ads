@@ -152,6 +152,17 @@ pdf.p("The application is implemented in Python (Flask) with SQLite. The CSV imp
       "reassignment is a single click and is recorded in the notification log.")
 pdf.p("Build and run instructions are provided in the README of the submission package "
       "(pip install flask; python run.py).")
+pdf.h2("5.1 Results on the official course data")
+pdf.p("The system was exercised with the two official CSV files from the course support "
+      "materials: 131 classrooms imported from the classrooms catalog and 26,019 lessons "
+      "from the timetabling example (September-December 2022). The quality engine reports: "
+      "99 distinct rooms used; average occupancy of 67.6% of normal capacity; zero room "
+      "double-bookings, showing the published timetable is internally consistent in time; "
+      "3,343 lessons (12.8%) whose enrolled students exceed the assigned room's normal "
+      "capacity; and 5,388 lessons (20.7%) whose requested room characteristics are not "
+      "satisfied by the assigned room. These last two findings are precisely the class of "
+      "problem the allocation optimiser addresses: for each flagged lesson it proposes "
+      "free rooms that satisfy capacity and requested features, ranked by best fit.")
 
 pdf.h1("6. Testing")
 pdf.p("Unit tests cover the domain rules: conflict detection (including the adjacent-lessons "
